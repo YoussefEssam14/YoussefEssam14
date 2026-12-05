@@ -24,6 +24,14 @@ Low-level system & software design · Building and deploying AI models · Proble
 
 <br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YoussefEssam14/YoussefEssam14/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YoussefEssam14/YoussefEssam14/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/YoussefEssam14/YoussefEssam14/output/github-snake.svg" />
+</picture>
+
+<br/>
+
 ## Let's Connect
 
 <a href="https://www.linkedin.com/in/youssef-essam-469ba5244/">
