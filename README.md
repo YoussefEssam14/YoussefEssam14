@@ -2,14 +2,13 @@
 
 <p>
   3rd-year Computer &amp; Systems Engineering student in Alexandria.<br/>
-  Focused on low-level system design, full-stack development, and building end-to-end AI systems.
 </p>
 
 <br/>
 
 ## Focus Areas
 
-Low-level system & software design · Building and deploying AI models · Problem solving & algorithmic thinking
+Low-level system & software design - Building and deploying AI models - Problem solving & algorithmic thinking
 
 <br/>
 
@@ -19,16 +18,9 @@ Low-level system & software design · Building and deploying AI models · Proble
 | :--- | :--- |
 | **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,python,ts,html,css,js&perline=10" height="30" /> |
 | **Frameworks** | <img src="https://skillicons.dev/icons?i=react,angular,spring,fastapi&perline=10" height="30" /> |
-| **AI / Data** | <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black" /> <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white" /> <img src="https://img.shields.io/badge/seaborn-%23444876.svg?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-%23white.svg?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white" alt="TensorFlow" /> |
+| **AI / Data** | <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black" /> <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white" /> <img src="https://img.shields.io/badge/seaborn-%23444876.svg?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-%23white.svg?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white" alt="PyTorch" />|
 | **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,linux,postgres,sqlite,docker,redis&perline=10" height="30" /> |
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YoussefEssam14/YoussefEssam14/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YoussefEssam14/YoussefEssam14/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/YoussefEssam14/YoussefEssam14/output/github-snake.svg" />
-</picture>
 
 <br/>
 
